@@ -1,6 +1,6 @@
 # Chat — Servidor
 
-Servidor TCP do Projeto 1 (Redes de Computadores). Cuida do registro e login, roteia
+Servidor TCP do Projeto de Redes de Computadores. Cuida do registro e login, roteia
 mensagens em tempo real, mantém presença e "digitando…" e guarda no MySQL a fila de
 mensagens para quem está offline. **Não tem interface gráfica.**
 
